@@ -1,0 +1,52 @@
+﻿#divpresentazione 
+{
+    background-image: url('../image/presentasfondo.jpg'); 
+    height: 500px; 
+    background-repeat: no-repeat;
+}
+.vista
+{
+    border-radius:5px;
+    position: absolute; 
+    width: 306px; 
+    height: 256px; 
+    top: 67px; 
+    left: 97px; 
+    background-color: rgba(0, 0, 0, 0.1); 
+}
+.vistasub
+{
+    border: 1px solid #000000; 
+    border-radius:5px; 
+    position: absolute; 
+    width: 300px; 
+    height: 250px; 
+    top: 3px; 
+    left: 3px; 
+    background-color: #FFFFFF;
+    cursor: pointer;
+}
+.vistabis
+{
+    border-radius:5px; 
+    position: absolute; 
+    width: 406px; 
+    height: 256px; 
+    top: 67px; 
+    left: 347px;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+.vistabissub
+{
+    padding: 5px; 
+    border: 1px solid #000000; 
+    border-radius:5px; 
+    position: absolute; 
+    width: 400px; 
+    height: 250px; 
+    top: 3px; 
+    left: 3px; 
+    background-color: #FFFFFF; 
+    color: #666666; 
+    font-size: large;
+}
